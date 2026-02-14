@@ -1,0 +1,8 @@
+venv/
+.venv/
+__pycache__/
+*.pyc
+.DS_Store
+gesture_data.csv
+gesture_rf.pkl
+gesture_mlp.pt
